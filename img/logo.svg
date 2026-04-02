@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+    <defs>
+        <linearGradient id="silver-grad" x1="20%" y1="0%" x2="80%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="30%" stop-color="#e0e0e0"/>
+            <stop offset="50%" stop-color="#acacac"/>
+            <stop offset="70%" stop-color="#d9d9d9"/>
+            <stop offset="100%" stop-color="#999999"/>
+        </linearGradient>
+
+        <linearGradient id="gold-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#FCE17A"/>
+            <stop offset="35%" stop-color="#C48E28"/>
+            <stop offset="55%" stop-color="#FEEDB2"/>
+            <stop offset="85%" stop-color="#986810"/>
+            <stop offset="100%" stop-color="#C29424"/>
+        </linearGradient>
+
+        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.4"/>
+            <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.6"/>
+        </filter>
+    </defs>
+
+    <g filter="url(#shadow)">
+        <g transform="translate(250, 240)">
+            <path d="M -20 -100 L -47 -235 A 240 240 0 0 1 47 -235 L 20 -100 A 100 100 0 0 0 -20 -100 Z" fill="url(#silver-grad)" transform="rotate(-72)" />
+            <path d="M -20 -100 L -47 -235 A 240 240 0 0 1 47 -235 L 20 -100 A 100 100 0 0 0 -20 -100 Z" fill="url(#silver-grad)" transform="rotate(-36)" />
+            <path d="M -20 -100 L -47 -235 A 240 240 0 0 1 47 -235 L 20 -100 A 100 100 0 0 0 -20 -100 Z" fill="url(#silver-grad)" transform="rotate(0)" />
+            <path d="M -20 -100 L -47 -235 A 240 240 0 0 1 47 -235 L 20 -100 A 100 100 0 0 0 -20 -100 Z" fill="url(#silver-grad)" transform="rotate(36)" />
+            <path d="M -20 -100 L -47 -235 A 240 240 0 0 1 47 -235 L 20 -100 A 100 100 0 0 0 -20 -100 Z" fill="url(#silver-grad)" transform="rotate(72)" />
+        </g>
+
+        <path d="M 24 286 L 110 286 L 110 256 L 180 256 L 180 286 L 476 286 L 476 312 L 24 312 Z" fill="url(#silver-grad)" />
+
+        <text x="250" y="420" font-family="'Sora', 'Montserrat', 'Segoe UI', sans-serif" font-weight="900" font-size="88" letter-spacing="4" text-anchor="middle" fill="url(#gold-grad)">SUNSHINE</text>
+        <text x="250" y="468" font-family="'Sora', 'Montserrat', 'Segoe UI', sans-serif" font-weight="700" font-size="34" letter-spacing="11" text-anchor="middle" fill="url(#gold-grad)">TEMPERED GLASS</text>
+    </g>
+</svg>
